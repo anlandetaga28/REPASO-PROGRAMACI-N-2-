@@ -3,3 +3,4 @@ fecha_utc,corrida,estado,motivo,filas,segundos
 2026-12-17T05:56:55+00:00,49987665537,rojo,la fuente falló: FS.AST.PRVT.GD.ZS: no contestó después de 4 intentos (SIMULACRO: el Banco Mundial no contesta (falla provocada a propósito)),0,14.0
 2026-12-17T05:59:21+00:00,49987993430,verde,todo bien,22,3.2
 2026-12-17T16:24:36+00:00,50100372994,verde,todo bien,22,1.7
+2026-12-18T16:09:18+00:00,50334497612,verde,todo bien,22,2.5
